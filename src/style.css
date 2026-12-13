@@ -1,0 +1,351 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #e8edf7;
+  background: #101827;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1100px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* ENCABEZADO */
+
+.header {
+  border-bottom: 1px solid #263247;
+  background: #111d2e;
+}
+
+.header .container {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.logo-icon {
+  color: #49dcb1;
+  font-size: 28px;
+}
+
+.header-label,
+.eyebrow {
+  color: #49dcb1;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* PRESENTACIÓN */
+
+.hero {
+  padding: 85px 0 65px;
+}
+
+.hero h1 {
+  margin: 15px 0;
+  color: #ffffff;
+  font-size: clamp(36px, 6vw, 60px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+.hero-description {
+  max-width: 560px;
+  color: #a8b4c8;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* BOTONES */
+
+.refresh-button {
+  margin-top: 22px;
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 8px;
+  background: #49dcb1;
+  color: #10251f;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.refresh-button:hover {
+  background: #70edc8;
+}
+
+.refresh-button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 4px;
+}
+
+/* MERCADO */
+
+.market {
+  padding: 35px 0 85px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.section-heading h2 {
+  margin: 8px 0 0;
+  color: #ffffff;
+  font-size: 28px;
+}
+
+.currency-label {
+  color: #a8b4c8;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* FORMULARIO DE BÚSQUEDA */
+
+.crypto-search {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: end;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: #e8edf7;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid #34445c;
+  border-radius: 8px;
+  background: #152236;
+  color: #e8edf7;
+  font: inherit;
+}
+
+.form-group input:focus-visible,
+.form-group select:focus-visible {
+  outline: 3px solid #49dcb1;
+  outline-offset: 3px;
+}
+
+.form-group input[aria-invalid='true'],
+.form-group select[aria-invalid='true'] {
+  border-color: #ff7777;
+}
+
+.form-group p {
+  margin: 0;
+  color: #ff9999;
+  font-size: 12px;
+}
+
+/* ESTADOS */
+
+.status {
+  min-height: 25px;
+  margin-bottom: 18px;
+  color: #a8b4c8;
+  font-size: 14px;
+}
+
+/* TARJETAS */
+
+.crypto-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.crypto-card {
+  padding: 28px;
+  border: 1px solid #263247;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #1b2940, #152236);
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.crypto-card:hover {
+  transform: translateY(-4px);
+  border-color: #49dcb1;
+}
+
+.crypto-card-selected {
+  border: 2px solid #49dcb1;
+  background: linear-gradient(145deg, #203b43, #152f39);
+  box-shadow: 0 0 0 2px rgba(73, 220, 177, 0.12);
+}
+
+.crypto-card-selected:hover {
+  border-color: #70edc8;
+}
+
+.crypto-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.crypto-card-header h3 {
+  margin: 0 0 6px;
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.crypto-symbol {
+  color: #8492a8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.crypto-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 12px;
+  background: #263b50;
+  color: #49dcb1;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.crypto-price {
+  margin: 28px 0 8px;
+  color: #ffffff;
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.crypto-description {
+  margin: 0;
+  color: #8492a8;
+  font-size: 13px;
+}
+
+.crypto-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: #49dcb1;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.crypto-link:hover {
+  color: #70edc8;
+  text-decoration: underline;
+}
+
+/* PIE DE PÁGINA */
+
+.footer {
+  border-top: 1px solid #263247;
+  background: #111d2e;
+  color: #8492a8;
+  font-size: 12px;
+}
+
+.footer .container {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* TABLETS Y CELULARES */
+
+@media (max-width: 700px) {
+  .hero {
+    padding: 60px 0 45px;
+  }
+
+  .crypto-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .crypto-search {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .footer .container {
+    padding: 18px 0;
+    align-items: start;
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+/* ACCESIBILIDAD: MOVIMIENTO REDUCIDO */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
